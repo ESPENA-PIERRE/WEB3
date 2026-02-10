@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Pierre Espeña</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background:
+                linear-gradient(
+                    rgba(220, 235, 245, 0.85),
+                    rgba(220, 235, 245, 0.85)
+                );
+            background-color: #eaf4fb;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin: 30px 0 0 40px;
+            color: #2d5a7a;
+            text-decoration: underline;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #1a3a4f;
+        }
+
+        header {
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: #2d4a5e;
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.5px;
+        }
+
+        .post-date {
+            font-size: 14px;
+            color: #4a6f8a;
+        }
+
+        .gallery-container {
+            border: 2px solid #b7d7ee;
+            padding: 35px;
+            margin: 0 auto 60px;
+            max-width: 900px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(150, 190, 220, 0.35);
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 0 20px;
+        }
+
+        .gallery-grid img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin: 5px;
+            opacity: 0.5;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-grid img:hover.border {
+            opacity: 1;
+            border: 4px ridge;
+            border-left-color: lime;
+            border-top-color: lime;
+            border-right-color: olive;
+            border-bottom-color: olive;
+        }
+
+        .gallery-grid img:hover.border2 {
+            opacity: 1;
+            border: 4px dashed;
+            border-left-color: green;
+            border-top-color: green;
+            border-right-color: orange;
+            border-bottom-color: orange;
+        }
+
+        .gallery-grid img:hover.box1 {
+            opacity: 1;
+            box-shadow: 10px 10px 15px orange;
+        }
+
+        .gallery-grid img:hover.box2 {
+            opacity: 1;
+            box-shadow: 10px 10px 45px 5px fuchsia;
+        }
+
+        .gallery-grid img:hover.box3 {
+            opacity: 1;
+            box-shadow: 0 0 1px 1px rgba(99, 255, 119, 0.75);
+        }
+
+        .gallery-grid img.box3 {
+            border: 3px solid #ddd;
+        }
+
+        footer {
+            text-align: center;
+            margin: 80px 0 30px;
+            font-size: 13px;
+            color: #4a6f8a;
+        }
+
+        .back-to-top {
+            display: inline-block;
+            margin-bottom: 15px;
+            padding: 12px 30px;
+            background-color: rgba(45, 90, 122, 0.9);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(45, 90, 122, 0.3);
+        }
+
+        .back-to-top:hover {
+            background-color: #1a3a4f;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(45, 90, 122, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<a href="index.html" class="back-link">← Back to Home</a>
+
+<header>
+    <h1>Photo Gallery</h1>
+    <div class="post-date">Memories Through Pictures</div>
+</header>
+
+<div class="gallery-container">
+    <div class="gallery-grid">
+        
+        <a href="gallery1.jpg" target="winImage">
+            <img src="gallery1.jpg" alt="Me and my Cats&Dog" title="Me and my Cats&Dog" class="border"/>
+        </a>
+        
+        <a href="gallery2.jpg" target="winImage">
+            <img src="gallery2.jpg" alt="Tammy" title="Tammy" class="border2"/>
+        </a>
+        
+        <a href="gallery3.jpg" target="winImage">
+            <img src="gallery3.jpg" alt="Nora Aunor" title="Nora Aunor" class="box1"/>
+        </a>
+        
+        <a href="gallery4.jpg" target="winImage">
+            <img src="gallery4.jpg" alt="Cat Activities" title="Cat Activities" class="box2"/>
+        </a>
+        
+        
+
+    </div>
+</div>
+
+<footer>
+
+    &copy; 2026 Pierre Espeña | All rights reserved.
+</footer>
+
+</body>
+</html>
